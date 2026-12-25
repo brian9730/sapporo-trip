@@ -173,15 +173,80 @@
             </svg>
           </div>
           <div class="flex-1 min-w-0">
-            <div class="text-xs font-bold text-frost uppercase tracking-wide mb-1">항공편 일정</div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
-              <div class="bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
-                <span class="text-xs font-semibold text-slate-500 block">가는 편 · 1/7 (목)</span>
-                <span class="font-bold text-navy">09:40 인천 → 12:20 삿포로</span>
+            <div class="text-xs font-bold text-frost uppercase tracking-wide mb-1.5">항공편 일정</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+              <!-- Outbound Flight -->
+              <div class="bg-slate-50 rounded-xl p-3 border border-slate-100 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="flex items-center justify-between gap-1.5 mb-1">
+                    <span class="text-xs font-semibold text-slate-500">가는 편 · 1/7 (목)</span>
+                    <span class="inline-flex items-center rounded-md bg-sky-100 px-2 py-0.5 text-[11px] font-extrabold text-sky-800">에어프레미아 YP751</span>
+                  </div>
+                  <div class="font-bold text-navy leading-snug">09:40 ICN T1 → 12:20 CTS 국제선</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 no-print">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD+%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 text-[11px] font-bold text-frost hover:bg-frostLight transition"
+                  >📍 인천공항 T1</a>
+                  <a
+                    href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-700 hover:bg-emerald-100 transition"
+                  >🗺️ 네이버지도</a>
+                  <a
+                    href="https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-yellow-50 border border-yellow-300 text-[11px] font-bold text-amber-900 hover:bg-yellow-100 transition"
+                  >🗺️ 카카오맵</a>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport+International+Terminal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 text-[11px] font-bold text-frost hover:bg-frostLight transition"
+                  >📍 신치토세 국제선</a>
+                </div>
               </div>
-              <div class="bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
-                <span class="text-xs font-semibold text-slate-500 block">오는 편 · 1/11 (월)</span>
-                <span class="font-bold text-navy">13:55 삿포로 → 17:10 인천</span>
+
+              <!-- Inbound Flight -->
+              <div class="bg-slate-50 rounded-xl p-3 border border-slate-100 flex flex-col justify-between gap-2">
+                <div>
+                  <div class="flex items-center justify-between gap-1.5 mb-1">
+                    <span class="text-xs font-semibold text-slate-500">오는 편 · 1/11 (월)</span>
+                    <span class="inline-flex items-center rounded-md bg-rose-100 px-2 py-0.5 text-[11px] font-extrabold text-rose-800">이스타항공 ZE628</span>
+                  </div>
+                  <div class="font-bold text-navy leading-snug">13:55 CTS 국제선 → 17:10 ICN T1</div>
+                </div>
+                <div class="flex flex-wrap gap-1.5 no-print">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport+International+Terminal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 text-[11px] font-bold text-frost hover:bg-frostLight transition"
+                  >📍 신치토세 국제선</a>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD+%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white border border-slate-200 text-[11px] font-bold text-frost hover:bg-frostLight transition"
+                  >📍 인천공항 T1</a>
+                  <a
+                    href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-700 hover:bg-emerald-100 transition"
+                  >🗺️ 네이버지도</a>
+                  <a
+                    href="https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-yellow-50 border border-yellow-300 text-[11px] font-bold text-amber-900 hover:bg-yellow-100 transition"
+                  >🗺️ 카카오맵</a>
+                </div>
               </div>
             </div>
           </div>
@@ -334,7 +399,7 @@
                 <h3 class="text-base font-bold text-navy">눈길 대비 &amp; 지하통로 활용</h3>
               </div>
               <p class="text-sm text-slate-600 leading-relaxed">
-                삿포로역~오도리~스스키노는 <strong class="text-navy">지하보행공간(치카호)</strong>과 <strong class="text-navy">폴타운</strong>으로 완전히 이어져 있어 눈보라를 피해 쾌적하게 이동할 수 있습니다. 다만 오타루와 비에이는 빙판길이 많으므로 <strong class="text-frost">미끄럼 방지 신발이나 착탈식 아이젠</strong>을 챙겨가면 훨씬 편합니다.
+                삿포로역~오도리~스스키노는 <strong class="text-navy">지하보행공간(치카호)</strong>과 <strong class="text-navy">폴타운</strong>으로 완전히 이어져 있어 눈보라를 피해 쾌적하게 이동할 수 있습니다. 오타루와 비에이 등 야외 빙판길 구간은 <strong class="text-frost">미끄럼 방지 기능이 있는 겨울 방한화</strong>를 착용하면 훨씬 안전하고 편하게 걸을 수 있습니다.
               </p>
             </article>
           </div>
@@ -347,9 +412,18 @@
               <h2 class="text-lg font-extrabold text-navy">출국 전 준비 체크리스트</h2>
               <p class="text-xs text-slate-500 mt-0.5">체크 상태는 브라우저에 자동 저장됩니다.</p>
             </div>
-            <span id="prep-progress-badge" class="inline-flex items-center rounded-full bg-frostLight text-frost px-3 py-1 text-xs font-bold">
-              0 / 8
-            </span>
+            <div class="flex items-center gap-2">
+              <span id="prep-progress-badge" class="inline-flex items-center rounded-full bg-frostLight text-frost px-3 py-1 text-xs font-bold">
+                0 / 10
+              </span>
+              <button
+                type="button"
+                id="btn-reset-prep"
+                class="no-print inline-flex items-center rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-500 hover:bg-slate-100 hover:text-navy transition"
+              >
+                초기화
+              </button>
+            </div>
           </div>
 
           <!-- Progress Bar -->
@@ -390,7 +464,7 @@
       'use strict';
 
       /* ---------------------------------------------------------
-         1. DATA DEFINITIONS
+1. DATA DEFINITIONS
       --------------------------------------------------------- */
       const CATEGORY_STYLES = {
         '출발·이동': 'bg-slate-100 text-slate-700 border-slate-200',
@@ -415,7 +489,7 @@
           dayNum: 1,
           label: 'Day 1',
           date: '1/7 (목)',
-          theme: '출발, 도착, 시내 쇼핑 & 스스키노 첫날 밤',
+          theme: '출국, 시내 쇼핑 & 스스키노 첫날 밤',
           items: [
             {
               id: 'd1-1',
@@ -423,39 +497,42 @@
               category: '출발·이동',
               title: '여행 출발',
               desc: '이른 아침 이동 시작! 여권과 겨울 방한용품 최종 확인 후 출발합니다.',
-              mapQuery: null
+              mapLinks: []
             },
             {
               id: 'd1-2',
               time: '05:30',
               category: '출발·이동',
               title: '최민기 픽업',
-              desc: '합류 후 인천국제공항으로 이동합니다.',
-              mapQuery: null
+              desc: '합류 후 인천국제공항 제1여객터미널(ICN T1)로 이동합니다.',
+              mapLinks: []
             },
             {
               id: 'd1-3',
-              time: '07:00 ~ 09:00',
+              time: '06:30 ~ 09:40',
               category: '항공',
-              title: '인천공항 도착 · 출국 수속 및 탑승 준비',
-              desc: '수하물 위탁, 보안검색 통과 후 면세점 쇼핑 및 탑승 게이트로 이동합니다.',
-              mapQuery: '인천국제공항'
+              title: '인천공항 T1 도착 & 출국 수속',
+              desc: '<strong>에어프레미아 YP751</strong> 수속, 수하물 위탁, 보안검색 통과 후 탑승 게이트로 이동합니다.',
+              mapLinks: []
             },
             {
               id: 'd1-4',
               time: '09:40 ~ 12:20',
               category: '항공',
-              title: '인천 출발 → 신치토세 공항 도착',
-              desc: '삿포로행 항공편 탑승 (약 2시간 40분 소요). 기내에서 비짓재팬웹 QR 미리 준비해 두면 입국이 빠릅니다.',
-              mapQuery: 'New Chitose Airport'
+              title: '인천 → 삿포로 비행 (에어프레미아 YP751)',
+              desc: 'ICN 제1여객터미널 출발 → 신치토세공항 국제선 터미널(CTS) 도착 (약 2시간 40분 소요). 비짓재팬웹 QR을 미리 캡처해 두면 입국이 빠릅니다.',
+              mapLinks: []
             },
             {
               id: 'd1-5',
               time: '12:20 ~ 14:10',
               category: '이동·숙소',
-              title: '신치토세 공항 → 호텔 이동 및 체크인',
-              desc: '입국 수속 후 지하 1층에서 <strong>JR 쾌속 에어포트</strong>(약 37분, 1,230엔) 탑승 → 삿포로역 하차. 눈이 오면 지하보행공간(치카호)으로 오도리·폴타운까지 바로 이동해 <strong>14:00 리치몬드 호텔 체크인</strong>.',
-              mapQuery: 'Richmond Hotel Sapporo Odori'
+              title: '신치토세 공항 국제선 도착 → 호텔 이동',
+              desc: '입국 수속 후 지하 1층에서 <strong>JR 쾌속 에어포트</strong>(약 37분, 1,230엔) 탑승 → 삿포로역 하차. 지하보행공간(치카호)·폴타운으로 <strong>리치몬드 호텔 삿포로 오도리</strong> 이동 및 <strong>14:00 체크인</strong>.',
+              mapLinks: [
+                { label: '신치토세 국제선 지도', url: 'https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport+International+Terminal' },
+                { label: '리치몬드 호텔 지도', query: 'Richmond Hotel Sapporo Odori' }
+              ]
             },
             {
               id: 'd1-6',
@@ -463,7 +540,10 @@
               category: '식사',
               title: '늦은 점심 (스프카레)',
               desc: '브레이크 타임이 없는 <strong>스아게 플러스</strong>(스스키노) 또는 <strong>오쿠시바 쇼텐</strong>(새우 국물 스프카레, 삿포로역 앞) 추천.',
-              mapQuery: 'Suage+ Sapporo'
+              mapLinks: [
+                { label: '스아게 플러스 지도', query: 'Suage+ Sapporo' },
+                { label: '오쿠시바 쇼텐 지도', query: 'Okushiba Shoten Sapporo' }
+              ]
             },
             {
               id: 'd1-7',
@@ -471,7 +551,10 @@
               category: '쇼핑',
               title: '삿포로역·오도리 집중 쇼핑',
               desc: '<strong>다이마루 삿포로점 · 스텔라 플레이스 · 마루이 이마이(오도리)</strong> 순회. 백화점 대부분 19:30~20:00 마감이라 첫날 오후 집중 공략이 유리합니다.',
-              mapQuery: 'Daimaru Sapporo'
+              mapLinks: [
+                { label: '다이마루 삿포로 지도', query: 'Daimaru Sapporo' },
+                { label: '마루이 이마이 지도', query: 'Marui Imai Sapporo Main Store' }
+              ]
             },
             {
               id: 'd1-8',
@@ -479,7 +562,11 @@
               category: '식사·야경',
               title: '저녁 식사 & 야경 산책',
               desc: '스스키노 <strong>징기스칸</strong>(다루마 5.5점 또는 이타다키마스) → 식후 오도리 공원 TV타워 야경 산책 및 <strong>메가돈키호테</strong>(호텔 후문 1분) 구경.',
-              mapQuery: 'Daruma 5.5 Sapporo'
+              mapLinks: [
+                { label: '다루마 5.5점 지도', query: 'Daruma 5.5 Sapporo' },
+                { label: '오도리 TV타워 지도', query: 'Sapporo TV Tower' },
+                { label: '메가돈키호테 지도', query: 'MEGA Don Quijote Sapporo Tanukikoji' }
+              ]
             }
           ]
         },
@@ -495,7 +582,9 @@
               category: '이동',
               title: '투어 집결 및 출발',
               desc: '보통 삿포로역 또는 오도리역 TV타워 앞 집결 (오도리 출발 상품이면 숙소에서 도보 5~7분 컷).',
-              mapQuery: 'Sapporo TV Tower'
+              mapLinks: [
+                { label: '삿포로 TV타워 지도', query: 'Sapporo TV Tower' }
+              ]
             },
             {
               id: 'd2-2',
@@ -503,7 +592,11 @@
               category: '관광',
               title: '비에이·후라노 핵심 투어',
               desc: '<strong>패치워크 로드</strong> → <strong>비에이역 점심</strong>(준페이 에비동 등) → <strong>크리스마스 나무</strong> → <strong>흰수염 폭포·청의 호수</strong> → 해 질 녘 <strong>닝구르테라스</strong> 라이트업 감상.',
-              mapQuery: 'Ningle Terrace Furano'
+              mapLinks: [
+                { label: '크리스마스 나무 지도', query: 'Christmas Tree Biei' },
+                { label: '흰수염 폭포 지도', query: 'Shirahige Waterfall Biei' },
+                { label: '닝구르테라스 지도', query: 'Ningle Terrace Furano' }
+              ]
             },
             {
               id: 'd2-3',
@@ -511,7 +604,9 @@
               category: '숙소',
               title: '삿포로 시내 복귀 & 휴식',
               desc: '투어 하차 후 호텔에서 잠깐 방한복 정리 및 짧은 휴식.',
-              mapQuery: 'Richmond Hotel Sapporo Odori'
+              mapLinks: [
+                { label: '리치몬드 호텔 지도', query: 'Richmond Hotel Sapporo Odori' }
+              ]
             },
             {
               id: 'd2-4',
@@ -519,7 +614,10 @@
               category: '식사',
               title: '저녁 식사 (체력 보충)',
               desc: '투어로 지친 날엔 멀리 가지 말고 숙소 인근 <strong>호르몬풍토</strong>(야키니쿠) 또는 <strong>이치겐 본점</strong>(진한 새우 미소라멘, 웨이팅 감안) 추천.',
-              mapQuery: 'Ebisoba Ichigen Main Shop Sapporo'
+              mapLinks: [
+                { label: '호르몬풍토 지도', query: 'Hormone Fudo Susukino Sapporo' },
+                { label: '이치겐 본점 지도', query: 'Ebisoba Ichigen Main Shop Sapporo' }
+              ]
             }
           ]
         },
@@ -536,7 +634,10 @@
               category: '관광·식사',
               title: '삿포로 시내 오전 투어',
               desc: '<strong>니조시장</strong>(호텔 도보 7분)에서 카이센동 아침/브런치 → <strong>삿포로 시계탑 · 홋카이도청 구본청사</strong> 산책.',
-              mapQuery: 'Nijo Market Sapporo'
+              mapLinks: [
+                { label: '니조시장 지도', query: 'Nijo Market Sapporo' },
+                { label: '홋카이도청 구본청사 지도', query: 'Former Hokkaido Government Office Building' }
+              ]
             },
             {
               id: 'd3-2',
@@ -544,7 +645,9 @@
               category: '이동',
               title: 'JR 이동 (삿포로 → 미나미오타루)',
               desc: '삿포로역에서 JR 쾌속 에어포트 탑승(약 35분). <strong>미나미오타루역</strong>에서 내려 오타루역 방향으로 걸으면 내리막·일직선 동선 완성!',
-              mapQuery: 'Minami-Otaru Station'
+              mapLinks: [
+                { label: '미나미오타루역 지도', query: 'Minami-Otaru Station' }
+              ]
             },
             {
               id: 'd3-3',
@@ -552,7 +655,10 @@
               category: '관광·디저트',
               title: '사카이마치도리 & 디저트 투어',
               desc: '<strong>오타루 오르골당</strong> → <strong>르타오 본점</strong>(2층 카페 치즈케이크·홍차) → <strong>키타카로</strong>(슈크림) · <strong>롯카테이</strong> → <strong>가마에이</strong>(어묵).',
-              mapQuery: 'Otaru Music Box Museum'
+              mapLinks: [
+                { label: '오타루 오르골당 지도', query: 'Otaru Music Box Museum' },
+                { label: '르타오 본점 지도', query: 'LeTAO Main Store Otaru' }
+              ]
             },
             {
               id: 'd3-4',
@@ -560,7 +666,9 @@
               category: '관광·야경',
               title: '오타루 운하 일몰 & 야경',
               desc: '가스등 점등 직전~직후 푸른 하늘빛일 때 사진이 가장 예쁩니다.',
-              mapQuery: 'Otaru Canal'
+              mapLinks: [
+                { label: '오타루 운하 지도', query: 'Otaru Canal' }
+              ]
             },
             {
               id: 'd3-5',
@@ -568,7 +676,10 @@
               category: '식사',
               title: '오타루 저녁 식사',
               desc: '<strong>마사즈시 본점</strong>(스시) 또는 <strong>와카도리지다이 나루토 본점</strong>(닭 반마리 튀김 + 맥주).',
-              mapQuery: 'Otaru Masazushi Main Branch'
+              mapLinks: [
+                { label: '마사즈시 본점 지도', query: 'Otaru Masazushi Main Branch' },
+                { label: '나루토 본점 지도', query: 'Wakadori Jidai Naruto Main Shop Otaru' }
+              ]
             },
             {
               id: 'd3-6',
@@ -576,7 +687,9 @@
               category: '이동·여유',
               title: '삿포로 복귀 & 2차',
               desc: '오타루역에서 JR 탑승 → 스스키노 이자카야 또는 호텔 1층 라운지(웰컴 드링크 활용)로 마무리.',
-              mapQuery: 'Otaru Station'
+              mapLinks: [
+                { label: '오타루역 지도', query: 'Otaru Station' }
+              ]
             }
           ]
         },
@@ -592,7 +705,10 @@
               category: '관광',
               title: '겨울 산책 (택 1)',
               desc: '① <strong>홋카이도 신궁 &amp; 마루야마 공원</strong>(눈 덮인 숲길 + 롯카테이 신궁점 한정 간식) 또는 ② <strong>시로이 코이비토 파크</strong>(동화 같은 건물·포토존).',
-              mapQuery: 'Hokkaido Jingu Sapporo'
+              mapLinks: [
+                { label: '홋카이도 신궁 지도', query: 'Hokkaido Jingu Sapporo' },
+                { label: '시로이 코이비토 파크 지도', query: 'Shiroi Koibito Park Sapporo' }
+              ]
             },
             {
               id: 'd4-2',
@@ -600,7 +716,10 @@
               category: '식사',
               title: '점심 식사',
               desc: '삿포로역 <strong>네무로 하나마루</strong>(스텔라 플레이스 6층, 오픈런/번호표 필수 회전초밥) 또는 <strong>스프카레 가라쿠</strong>.',
-              mapQuery: 'Nemuro Hanamaru JR Tower Stellar Place'
+              mapLinks: [
+                { label: '네무로 하나마루 지도', query: 'Nemuro Hanamaru JR Tower Stellar Place' },
+                { label: '스프카레 가라쿠 지도', query: 'Soup Curry GARAKU Sapporo' }
+              ]
             },
             {
               id: 'd4-3',
@@ -608,7 +727,9 @@
               category: '관광',
               title: '삿포로 맥주 박물관',
               desc: '붉은 벽돌 건물 관람 후 <strong>맥주 3종 시음 세트</strong>(800엔, 삿포로 클래식·카이타쿠시 등) 즐기기.',
-              mapQuery: 'Sapporo Beer Museum'
+              mapLinks: [
+                { label: '삿포로 맥주 박물관 지도', query: 'Sapporo Beer Museum' }
+              ]
             },
             {
               id: 'd4-4',
@@ -616,7 +737,10 @@
               category: '야경',
               title: '모이와야마 전망대 야경',
               desc: '로프웨이+모리스카 탑승. 눈 덮인 삿포로 도심 야경 압권 (바람이 매서워 핫팩·장갑 필수, 기상 악화 시 <strong>JR타워 T38 전망대</strong>로 대체).',
-              mapQuery: 'Mt. Moiwa Ropeway Sapporo'
+              mapLinks: [
+                { label: '모이와야마 전망대 지도', query: 'Mt. Moiwa Ropeway Sapporo' },
+                { label: 'JR타워 T38 지도', query: 'JR Tower Observatory T38 Sapporo' }
+              ]
             },
             {
               id: 'd4-5',
@@ -624,7 +748,11 @@
               category: '식사',
               title: '마지막 날 저녁 만찬',
               desc: '<strong>효우세츠노몬 / 카니혼케</strong>(털게·대게 코스, 예약 권장) 또는 <strong>스키야키 젠 / 요조라노 징기스칸</strong>(스스키노 관람차 뷰).',
-              mapQuery: 'Hyosetsu no Mon Sapporo'
+              mapLinks: [
+                { label: '효우세츠노몬 지도', query: 'Hyosetsu no Mon Sapporo' },
+                { label: '카니혼케 지도', query: 'Sapporo Kani Honke' },
+                { label: '요조라노 본점 지도', query: 'Yozora no Jingisukan Sapporo' }
+              ]
             },
             {
               id: 'd4-6',
@@ -632,7 +760,9 @@
               category: '쇼핑',
               title: '최종 쇼핑 & 짐 싸기',
               desc: '숙소 바로 앞 <strong>메가돈키호테</strong>에서 면세 쇼핑 마무리 및 캐리어 패킹.',
-              mapQuery: 'MEGA Don Quijote Sapporo Tanukikoji'
+              mapLinks: [
+                { label: '메가돈키호테 지도', query: 'MEGA Don Quijote Sapporo Tanukikoji' }
+              ]
             }
           ]
         },
@@ -648,7 +778,9 @@
               category: '이동',
               title: '체크아웃 & 공항 이동',
               desc: '<strong>JR 쾌속 에어포트</strong> 탑승 → 10:40~10:50경 신치토세 공항 도착.',
-              mapQuery: 'Sapporo Station'
+              mapLinks: [
+                { label: '삿포로역 지도', query: 'Sapporo Station' }
+              ]
             },
             {
               id: 'd5-2',
@@ -656,23 +788,31 @@
               category: '식사·쇼핑',
               title: '공항 국내선 맛집·기념품',
               desc: '국제선 수속 전 <strong>국내선 2~3층</strong> 필수 방문! <strong>키노토야</strong>(치즈타르트·극상 우유 아이스크림), <strong>로이스 초콜릿</strong>, <strong>르타오</strong>, <strong>홋카이도 라멘도장</strong>(에비소바 이치겐 등) 해결.',
-              mapQuery: 'New Chitose Airport Domestic Terminal'
+              mapLinks: [
+                { label: '신치토세 국내선 지도', url: 'https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport+Domestic+Terminal' }
+              ]
             },
             {
               id: 'd5-3',
               time: '12:00 ~ 13:55',
               category: '항공',
-              title: '출국 수속 & 탑승',
+              title: '국제선 출국 수속 & 탑승 (이스타항공 ZE628)',
               desc: '1월 성수기 국제선 보안검색 대기가 길어 늦어도 <strong>12:00 전후 수속</strong> 권장.',
-              mapQuery: 'New Chitose Airport International Terminal'
+              mapLinks: [
+                { label: '신치토세 국제선 지도', url: 'https://www.google.com/maps/search/?api=1&query=New+Chitose+Airport+International+Terminal' }
+              ]
             },
             {
               id: 'd5-4',
               time: '13:55 ~ 17:10',
               category: '항공',
-              title: '신치토세 출발 → 인천공항 도착',
-              desc: '안전하게 귀국! 즐거운 추억과 함께 마무리합니다.',
-              mapQuery: null
+              title: '삿포로 → 인천 귀국 (이스타항공 ZE628)',
+              desc: '신치토세 국제선(CTS) 출발 → <strong>인천국제공항 제1여객터미널(ICN T1)</strong> 도착. 즐거운 추억과 함께 마무리합니다!',
+              mapLinks: [
+                { label: '인천공항 T1 구글맵', url: 'https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD+%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90' },
+                { label: '네이버지도', url: 'https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90', style: 'naver' },
+                { label: '카카오맵', url: 'https://map.kakao.com/link/search/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%A0%9C1%EC%97%AC%EA%B0%9D%ED%84%B0%EB%AF%B8%EB%84%90', style: 'kakao' }
+              ]
             }
           ]
         }
@@ -747,18 +887,20 @@
       ];
 
       const PREP_CHECKLIST = [
-        { id: 'prep-1', text: '여권 원본 (텍스리펀·면세 쇼핑용 상시 휴대)' },
-        { id: 'prep-2', text: '비짓재팬웹(Visit Japan Web) 사전 등록 및 QR 캡처' },
-        { id: 'prep-3', text: '비에이·후라노 버스투어 바우처 & 집결지 확인' },
-        { id: 'prep-4', text: '징기스칸 / 게 요리 / 오타루 스시 사전 예약' },
-        { id: 'prep-5', text: '미끄럼 방지 방한화 & 착탈식 아이젠' },
-        { id: 'prep-6', text: '핫팩·방한 장갑·목도리·귀도리 (모이와야마·비에이 필수)' },
-        { id: 'prep-7', text: '엔화 현금 & 해외결제 카드 / eSIM 또는 로밍' },
-        { id: 'prep-8', text: '보조배터리 (추운 날씨 배터리 급방전 대비)' }
+        { id: 'prep-1', text: '여권 원본 (유효기간 확인 및 텍스리펀용 상시 휴대)' },
+        { id: 'prep-2', text: '항공권(YP751 / ZE628) & 리치몬드 호텔 바우처' },
+        { id: 'prep-3', text: 'Visit Japan Web 사전 등록 (입국·세관 QR 캡처)' },
+        { id: 'prep-4', text: '일본 유심 / eSIM 또는 로밍 준비' },
+        { id: 'prep-5', text: '엔화 현금 & 해외결제 수수료 무료 카드' },
+        { id: 'prep-6', text: '비에이 버스투어 및 주요 맛집 사전 예약 확인' },
+        { id: 'prep-7', text: '방한복 (롱패딩·히트텍·장갑·목도리·비니·핫팩)' },
+        { id: 'prep-8', text: '미끄럼 방지 겨울 방한화 (방수 기능 권장)' },
+        { id: 'prep-9', text: '110V 돼지코 어댑터 & 대용량 보조배터리' },
+        { id: 'prep-10', text: '상비약 & 립밤·핸드크림 (건조한 실내 대비)' }
       ];
 
       /* ---------------------------------------------------------
-         2. STATE & STORAGE HELPERS
+2. STATE & STORAGE HELPERS
       --------------------------------------------------------- */
       const STORAGE_TIMELINE_KEY = 'sapporo_2027_timeline_done';
       const STORAGE_PREP_KEY = 'sapporo_2027_prep_done';
@@ -788,7 +930,7 @@
       const prepDone = loadSet(STORAGE_PREP_KEY);
 
       /* ---------------------------------------------------------
-         3. HERO SNOWFALL & D-DAY
+3. HERO SNOWFALL & D-DAY
       --------------------------------------------------------- */
       function initSnowfall() {
         const container = document.getElementById('snow-container');
@@ -830,7 +972,7 @@
       }
 
       /* ---------------------------------------------------------
-         4. TOAST & SHARE / COPY / PRINT
+4. TOAST & SHARE / COPY / PRINT
       --------------------------------------------------------- */
       let toastTimer = null;
       function showToast(message, icon = '✅') {
@@ -855,15 +997,15 @@
         const lines = [
           '❄️ [삿포로 4박 5일 겨울 여행 일정]',
           '📅 2027.01.07(목) ~ 01.11(월)',
-          '✈️ 가는 편: 1/7 09:40 인천 → 12:20 삿포로',
-          '✈️ 오는 편: 1/11 13:55 삿포로 → 17:10 인천',
+          '✈️ 가는 편: 에어프레미아 YP751 (1/7 09:40 인천 T1 → 12:20 신치토세 국제선)',
+          '✈️ 오는 편: 이스타항공 ZE628 (1/11 13:55 신치토세 국제선 → 17:10 인천 T1)',
           '🏨 숙소: 리치몬드 호텔 삿포로 오도리',
           '',
-          '▶ Day 1 (1/7 목): 05:00 출발 · 05:30 최민기 픽업 · 공항 · 체크인 · 스프카레 · 백화점 쇼핑 · 스스키노 징기스칸',
+          '▶ Day 1 (1/7 목): 05:00 출발 · 05:30 최민기 픽업 · 인천 T1(YP751) · 체크인 · 스프카레 · 백화점 쇼핑 · 스스키노 징기스칸',
           '▶ Day 2 (1/8 금): 비에이·후라노 설경 버스투어 · 닝구르테라스 · 호르몬풍토/이치겐',
           '▶ Day 3 (1/9 토): 니조시장 · 시내 산책 · 오후 오타루(사카이마치도리·운하 야경·마사즈시)',
           '▶ Day 4 (1/10 일): 홋카이도 신궁/시로이코이비토 · 하나마루 · 맥주박물관 · 모이와야마 야경 · 게 요리',
-          '▶ Day 5 (1/11 월): 체크아웃 · 신치토세 공항 국내선 맛집/기념품 · 13:55 출발 → 17:10 인천 도착'
+          '▶ Day 5 (1/11 월): 체크아웃 · 신치토세 공항 국내선 맛집/기념품 · 13:55 ZE628 출발 → 17:10 인천 T1 도착'
         ];
         return lines.join('\n');
       }
@@ -886,7 +1028,7 @@
       }
 
       /* ---------------------------------------------------------
-         5. RENDER TAB 1: SCHEDULE
+5. RENDER TAB 1: SCHEDULE
       --------------------------------------------------------- */
       function renderDayPills() {
         const container = document.getElementById('day-pills-container');
@@ -948,11 +1090,20 @@
             const isDone = timelineDone.has(item.id);
             const catClass = CATEGORY_STYLES[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
             const isLast = idx === day.items.length - 1;
-            const mapBtnHtml = item.mapQuery
-              ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 mt-2.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-semibold text-frost hover:bg-frostLight transition">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                  지도 보기
-                </a>`
+            const links = item.mapLinks || [];
+            const mapBtnHtml = links.length > 0
+              ? `<div class="no-print mt-2.5 flex flex-wrap gap-1.5">${links.map(link => {
+                  const href = link.url || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(link.query)}`;
+                  const btnStyle = link.style === 'naver'
+                    ? 'bg-emerald-50 border-emerald-200 text-emerald-700 hover:bg-emerald-100'
+                    : link.style === 'kakao'
+                      ? 'bg-yellow-50 border-yellow-300 text-amber-900 hover:bg-yellow-100'
+                      : 'bg-slate-50 border-slate-200 text-frost hover:bg-frostLight';
+                  return `<a href="${href}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border text-xs font-semibold transition ${btnStyle}">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    ${link.label}
+                  </a>`;
+                }).join('')}</div>`
               : '';
 
             return `
@@ -1044,7 +1195,7 @@
       }
 
       /* ---------------------------------------------------------
-         6. RENDER TAB 2: FOOD LIST
+6. RENDER TAB 2: FOOD LIST
       --------------------------------------------------------- */
       function renderFoodPills() {
         const container = document.getElementById('food-pills-container');
@@ -1134,7 +1285,7 @@
       }
 
       /* ---------------------------------------------------------
-         7. RENDER TAB 3: PREP CHECKLIST
+7. RENDER TAB 3: PREP CHECKLIST
       --------------------------------------------------------- */
       function renderPrepChecklist() {
         const container = document.getElementById('prep-checklist-container');
@@ -1189,7 +1340,7 @@
       }
 
       /* ---------------------------------------------------------
-         8. TAB SWITCHING & HEADER ACTIONS
+8. TAB SWITCHING & HEADER ACTIONS
       --------------------------------------------------------- */
       function switchTab(tabName) {
         activeTab = tabName;
@@ -1245,10 +1396,20 @@
             setTimeout(() => window.print(), 150);
           });
         }
+
+        const btnResetPrep = document.getElementById('btn-reset-prep');
+        if (btnResetPrep) {
+          btnResetPrep.addEventListener('click', () => {
+            prepDone.clear();
+            saveSet(STORAGE_PREP_KEY, prepDone);
+            renderPrepChecklist();
+            showToast('준비 체크리스트가 초기화되었습니다.', '🔄');
+          });
+        }
       }
 
       /* ---------------------------------------------------------
-         9. INITIALIZE APP
+9. INITIALIZE APP
       --------------------------------------------------------- */
       window.addEventListener('DOMContentLoaded', () => {
         initSnowfall();
