@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>삿포로 4박 5일 여행 일정 (2027.01.07 - 01.11)</title>
+  <!-- Pretendard Font CDN -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', '-apple-system', 'BlinkMacSystemFont', 'Apple SD Gothic Neo', 'Noto Sans KR', 'sans-serif'],
+          },
+          colors: {
+            snow: '#F6F9FC',
+            navy: '#0F1E36',
+            frost: '#2B6CB0',
+            frostLight: '#EBF4FF',
+            amberWarm: '#D97706',
+            amberSoft: '#FEF3C7',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      background-color: #F6F9FC;
+      color: #0F1E36;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    /* Hide scrollbar for horizontal pill containers */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Subtle Snowfall Animation inside Hero Banner only */
+    @keyframes snowfall {
+      0% {
+        transform: translateY(-10px) translateX(0px);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.75;
+      }
+      85% {
+        opacity: 0.75;
+      }
+      100% {
+        transform: translateY(260px) translateX(18px);
+        opacity: 0;
+      }
+    }
+    .snowflake {
+      position: absolute;
+      top: -12px;
+      background: white;
+      border-radius: 9999px;
+      pointer-events: none;
+      animation-name: snowfall;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+    }
+
+    /* Smooth tab panel fade */
+    .tab-panel {
+      animation: fadeIn 0.22s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Checked timeline item subtle styling */
+    .item-done .item-title {
+      text-decoration: line-through;
+      color: #94A3B8;
+    }
+    .item-done .item-desc {
+      opacity: 0.65;
+    }
+
+    /* Print optimization */
+    @media print {
+      body { background: #FFFFFF !important; }
+      .no-print { display: none !important; }
+      .print-break-avoid { break-inside: avoid; }
+      .tab-panel { display: block !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-blue-100 selection:text-navy">
+
+  <!-- Main Responsive Container -->
+  <div class="mx-auto w-full max-w-[740px] bg-snow min-h-screen shadow-sm sm:my-4 sm:rounded-3xl sm:overflow-hidden sm:border sm:border-slate-200/80">
+
+    <!-- ==================== HERO BANNER ==================== -->
+    <header class="relative overflow-hidden bg-gradient-to-br from-[#0B172A] via-[#0F1E36] to-[#1B3A63] text-white px-5 pt-7 pb-8 sm:px-8 sm:pt-9 sm:pb-10">
+      <!-- Subtle Snowfall Layer -->
+      <div id="snow-container" class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true"></div>
+      <!-- Soft Ambient Glow -->
+      <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-amber-400/10 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-20 -left-16 w-64 h-64 rounded-full bg-sky-400/10 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <!-- Top Row: Badge & D-Day -->
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-wider uppercase text-sky-200 backdrop-blur-sm">
+            ❄️ SAPPORO WINTER TRIP
+          </span>
+          <span id="dday-badge" class="inline-flex items-center rounded-full bg-amber-400/20 border border-amber-300/40 px-3 py-1 text-xs font-bold text-amber-200">
+            D-Day 계산중
+          </span>
+        </div>
+
+        <!-- Title & Dates -->
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug text-white">
+          삿포로 4박 5일 여행 일정
+        </h1>
+        <p class="mt-1.5 text-sm sm:text-base text-slate-300 font-medium">
+          2027.01.07 (목) – 01.11 (월) · 삿포로 · 비에이 · 오타루
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="mt-5 flex flex-wrap items-center gap-2.5 no-print">
+          <button
+            type="button"
+            id="btn-share-copy"
+            class="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-white text-navy text-sm font-bold shadow-sm hover:bg-sky-50 active:scale-[0.98] transition"
+          >
+            <svg class="w-4 h-4 text-frost" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            공유 / 텍스트 복사
+          </button>
+
+          <button
+            type="button"
+            id="btn-print-all"
+            class="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white text-sm font-semibold hover:bg-white/20 active:scale-[0.98] transition backdrop-blur-sm"
+          >
+            <svg class="w-4 h-4 text-sky-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+            </svg>
+            전체 펼치기 / 인쇄
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== QUICK SUMMARY CARDS ==================== -->
+    <section class="px-4 sm:px-6 -mt-4 relative z-20 space-y-3">
+      <!-- Flight & Hotel Card -->
+      <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-4">
+        <!-- Flights -->
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-frostLight text-frost flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="text-xs font-bold text-frost uppercase tracking-wide mb-1">항공편 일정</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+              <div class="bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
+                <span class="text-xs font-semibold text-slate-500 block">가는 편 · 1/7 (목)</span>
+                <span class="font-bold text-navy">09:40 인천 → 12:20 삿포로</span>
+              </div>
+              <div class="bg-slate-50 rounded-xl px-3 py-2 border border-slate-100">
+                <span class="text-xs font-semibold text-slate-500 block">오는 편 · 1/11 (월)</span>
+                <span class="font-bold text-navy">13:55 삿포로 → 17:10 인천</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-slate-100" />
+
+        <!-- Hotel -->
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-amberSoft text-amberWarm flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div class="text-xs font-bold text-amberWarm uppercase tracking-wide">숙소 (4박)</div>
+                <h2 class="text-base font-bold text-navy">리치몬드 호텔 삿포로 오도리</h2>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Richmond+Hotel+Sapporo+Odori"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="no-print inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-xl bg-frostLight text-frost text-xs font-bold hover:bg-blue-100 transition"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                구글맵 보기
+              </a>
+            </div>
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              다누키코지 아케이드 &amp; 지하상가(폴타운) 직결! 눈길에 캐리어를 끌지 않고도 삿포로역·오도리·스스키노를 오가기 최적의 입지입니다.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Winter Sunset Key Point Banner -->
+      <div class="rounded-2xl bg-amberSoft/80 border border-amber-200 px-4 py-3.5 flex items-start gap-3">
+        <span class="text-lg leading-none mt-0.5" aria-hidden="true">🌅</span>
+        <p class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+          <strong class="font-bold text-amber-900">1월 삿포로 핵심 포인트:</strong>
+          해가 <strong>오후 4시 15분~30분경</strong> 매우 빨리 집니다. 야외 일정은 낮에 집중하고, 해 질 녘 야경과 실내 쇼핑·식사를 묶는 동선으로 구성했습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== STICKY MAIN NAVIGATION TABS ==================== -->
+    <nav class="sticky top-0 z-30 mt-5 bg-snow/95 backdrop-blur-md border-b border-slate-200/90 px-4 sm:px-6 no-print" aria-label="메인 탭">
+      <div class="grid grid-cols-3 gap-1.5 py-2.5">
+        <button
+          type="button"
+          data-tab="schedule"
+          class="main-tab-btn min-h-[44px] rounded-xl text-sm font-bold transition flex items-center justify-center gap-1.5 bg-navy text-white shadow-sm"
+        >
+          <span>📅</span> 일자별 일정
+        </button>
+        <button
+          type="button"
+          data-tab="food"
+          class="main-tab-btn min-h-[44px] rounded-xl text-sm font-bold transition flex items-center justify-center gap-1.5 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
+        >
+          <span>🍲</span> 맛집 리스트
+        </button>
+        <button
+          type="button"
+          data-tab="tips"
+          class="main-tab-btn min-h-[44px] rounded-xl text-sm font-bold transition flex items-center justify-center gap-1.5 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50"
+        >
+          <span>✅</span> 실전 팁 &amp; 체크
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==================== MAIN CONTENT AREA ==================== -->
+    <main class="px-4 sm:px-6 py-5 pb-14">
+
+      <!-- ==================== TAB 1: 일자별 일정 ==================== -->
+      <section id="panel-schedule" class="tab-panel">
+        <!-- Day Selector Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-3 no-print" id="day-pills-container">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Progress Summary Bar for Timeline -->
+        <div class="flex items-center justify-between bg-white rounded-xl border border-slate-200/80 px-3.5 py-2.5 mb-5 text-xs text-slate-600 no-print">
+          <span class="font-medium">일정 완료 체크 (자동 저장)</span>
+          <span id="timeline-progress-text" class="font-bold text-frost">0 / 0 완료</span>
+        </div>
+
+        <!-- Days Timeline Container -->
+        <div id="timeline-container" class="space-y-6">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: 맛집 리스트 ==================== -->
+      <section id="panel-food" class="tab-panel hidden">
+        <div class="mb-4">
+          <h2 class="text-lg font-extrabold text-navy">삿포로·오타루 실패 없는 맛집</h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">카테고리를 눌러 원하는 메뉴별 추천 식당과 구글맵을 확인하세요.</p>
+        </div>
+
+        <!-- Menu Category Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-4 no-print" id="food-pills-container">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Food Cards Container -->
+        <div id="food-list-container" class="space-y-3.5">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: 실전 팁 & 체크 ==================== -->
+      <section id="panel-tips" class="tab-panel hidden space-y-6">
+        <!-- Highlight Tip Cards -->
+        <div>
+          <h2 class="text-lg font-extrabold text-navy mb-3">동선 · 쇼핑 · 예약 실전 팁</h2>
+          <div class="space-y-3">
+            <!-- Tip 1 -->
+            <article class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-sm print-break-avoid">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-amberSoft text-amberWarm text-sm">🛍️</span>
+                <h3 class="text-base font-bold text-navy">백화점 명품 쇼핑 동선</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                첫날 오후 <strong class="text-navy">다이마루 삿포로점 1층</strong>에는 루이비통·프라다·생로랑이 한데 모여 있어 재고 비교와 텍스리펀 처리가 가장 빠릅니다. 재고가 없다면 숙소에서 도보 5분 거리인 <strong class="text-navy">마루이 이마이 삿포로 본점</strong>(루이비통·생로랑 입점)을 연달아 들르는 동선이 깔끔합니다. <strong class="text-frost">여권 원본</strong>을 반드시 챙기고, 백화점 인포메이션에서 외국인 게스트 쿠폰(5% 할인, 일부 명품 제외)도 미리 확인하세요.
+              </p>
+            </article>
+
+            <!-- Tip 2 -->
+            <article class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-sm print-break-avoid">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-rose-50 text-rose-600 text-sm">📅</span>
+                <h3 class="text-base font-bold text-navy">출발 1~2주 전 사전 예약 필수</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                징기스칸(<strong class="text-navy">요조라노, 마츠오</strong>), 게 요리(<strong class="text-navy">카니혼케·효우세츠노몬</strong>), 오타루 유명 스시집(<strong class="text-navy">마사즈시·이세즈시</strong>)은 1월 성수기에 워크인이 어렵습니다. 구글맵 예약이나 공식 사이트로 미리 잡아두면 추운 날 웨이팅을 크게 줄일 수 있습니다.
+              </p>
+            </article>
+
+            <!-- Tip 3 -->
+            <article class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-sm print-break-avoid">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-frostLight text-frost text-sm">❄️</span>
+                <h3 class="text-base font-bold text-navy">눈길 대비 &amp; 지하통로 활용</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                삿포로역~오도리~스스키노는 <strong class="text-navy">지하보행공간(치카호)</strong>과 <strong class="text-navy">폴타운</strong>으로 완전히 이어져 있어 눈보라를 피해 쾌적하게 이동할 수 있습니다. 다만 오타루와 비에이는 빙판길이 많으므로 <strong class="text-frost">미끄럼 방지 신발이나 착탈식 아이젠</strong>을 챙겨가면 훨씬 편합니다.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Interactive Prep Checklist -->
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-sm">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-lg font-extrabold text-navy">출국 전 준비 체크리스트</h2>
+              <p class="text-xs text-slate-500 mt-0.5">체크 상태는 브라우저에 자동 저장됩니다.</p>
+            </div>
+            <span id="prep-progress-badge" class="inline-flex items-center rounded-full bg-frostLight text-frost px-3 py-1 text-xs font-bold">
+              0 / 8
+            </span>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-4">
+            <div id="prep-progress-bar" class="h-full bg-frost rounded-full transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <!-- Checklist Items -->
+          <div id="prep-checklist-container" class="space-y-2">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200/80 bg-white px-5 py-6 text-center text-xs text-slate-400">
+      <p class="font-semibold text-slate-500">SAPPORO WINTER TRIP · 2027.01.07 – 01.11</p>
+      <p class="mt-1">즐겁고 안전한 삿포로 여행 되세요 ❄️</p>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200 bg-navy text-white text-sm font-semibold px-4 py-3 rounded-2xl shadow-lg flex items-center gap-2 whitespace-nowrap"
+  >
+    <span id="toast-icon">✅</span>
+    <span id="toast-message">복사되었습니다!</span>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------------------------------------------------------
+         1. DATA DEFINITIONS
+      --------------------------------------------------------- */
+      const CATEGORY_STYLES = {
+        '출발·이동': 'bg-slate-100 text-slate-700 border-slate-200',
+        '이동':     'bg-slate-100 text-slate-700 border-slate-200',
+        '항공':     'bg-sky-100 text-sky-800 border-sky-200',
+        '이동·숙소': 'bg-indigo-50 text-indigo-700 border-indigo-200',
+        '숙소':     'bg-indigo-50 text-indigo-700 border-indigo-200',
+        '식사':     'bg-amber-100 text-amber-800 border-amber-200',
+        '식사·야경': 'bg-amber-100 text-amber-800 border-amber-200',
+        '식사·쇼핑': 'bg-amber-100 text-amber-800 border-amber-200',
+        '쇼핑':     'bg-pink-50 text-pink-700 border-pink-200',
+        '관광':     'bg-emerald-50 text-emerald-700 border-emerald-200',
+        '관광·식사': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        '관광·디저트': 'bg-emerald-50 text-emerald-700 border-emerald-200',
+        '관광·야경': 'bg-violet-50 text-violet-700 border-violet-200',
+        '야경':     'bg-violet-50 text-violet-700 border-violet-200',
+        '이동·여유': 'bg-teal-50 text-teal-700 border-teal-200',
+      };
+
+      const ITINERARY_DAYS = [
+        {
+          dayNum: 1,
+          label: 'Day 1',
+          date: '1/7 (목)',
+          theme: '출발, 도착, 시내 쇼핑 & 스스키노 첫날 밤',
+          items: [
+            {
+              id: 'd1-1',
+              time: '05:00',
+              category: '출발·이동',
+              title: '여행 출발',
+              desc: '이른 아침 이동 시작! 여권과 겨울 방한용품 최종 확인 후 출발합니다.',
+              mapQuery: null
+            },
+            {
+              id: 'd1-2',
+              time: '05:30',
+              category: '출발·이동',
+              title: '최민기 픽업',
+              desc: '합류 후 인천국제공항으로 이동합니다.',
+              mapQuery: null
+            },
+            {
+              id: 'd1-3',
+              time: '07:00 ~ 09:00',
+              category: '항공',
+              title: '인천공항 도착 · 출국 수속 및 탑승 준비',
+              desc: '수하물 위탁, 보안검색 통과 후 면세점 쇼핑 및 탑승 게이트로 이동합니다.',
+              mapQuery: '인천국제공항'
+            },
+            {
+              id: 'd1-4',
+              time: '09:40 ~ 12:20',
+              category: '항공',
+              title: '인천 출발 → 신치토세 공항 도착',
+              desc: '삿포로행 항공편 탑승 (약 2시간 40분 소요). 기내에서 비짓재팬웹 QR 미리 준비해 두면 입국이 빠릅니다.',
+              mapQuery: 'New Chitose Airport'
+            },
+            {
+              id: 'd1-5',
+              time: '12:20 ~ 14:10',
+              category: '이동·숙소',
+              title: '신치토세 공항 → 호텔 이동 및 체크인',
+              desc: '입국 수속 후 지하 1층에서 <strong>JR 쾌속 에어포트</strong>(약 37분, 1,230엔) 탑승 → 삿포로역 하차. 눈이 오면 지하보행공간(치카호)으로 오도리·폴타운까지 바로 이동해 <strong>14:00 리치몬드 호텔 체크인</strong>.',
+              mapQuery: 'Richmond Hotel Sapporo Odori'
+            },
+            {
+              id: 'd1-6',
+              time: '14:30 ~ 15:30',
+              category: '식사',
+              title: '늦은 점심 (스프카레)',
+              desc: '브레이크 타임이 없는 <strong>스아게 플러스</strong>(스스키노) 또는 <strong>오쿠시바 쇼텐</strong>(새우 국물 스프카레, 삿포로역 앞) 추천.',
+              mapQuery: 'Suage+ Sapporo'
+            },
+            {
+              id: 'd1-7',
+              time: '15:30 ~ 19:00',
+              category: '쇼핑',
+              title: '삿포로역·오도리 집중 쇼핑',
+              desc: '<strong>다이마루 삿포로점 · 스텔라 플레이스 · 마루이 이마이(오도리)</strong> 순회. 백화점 대부분 19:30~20:00 마감이라 첫날 오후 집중 공략이 유리합니다.',
+              mapQuery: 'Daimaru Sapporo'
+            },
+            {
+              id: 'd1-8',
+              time: '19:30 ~ 21:30',
+              category: '식사·야경',
+              title: '저녁 식사 & 야경 산책',
+              desc: '스스키노 <strong>징기스칸</strong>(다루마 5.5점 또는 이타다키마스) → 식후 오도리 공원 TV타워 야경 산책 및 <strong>메가돈키호테</strong>(호텔 후문 1분) 구경.',
+              mapQuery: 'Daruma 5.5 Sapporo'
+            }
+          ]
+        },
+        {
+          dayNum: 2,
+          label: 'Day 2',
+          date: '1/8 (금)',
+          theme: '비에이·후라노 설경 버스투어',
+          items: [
+            {
+              id: 'd2-1',
+              time: '07:30 ~ 08:00',
+              category: '이동',
+              title: '투어 집결 및 출발',
+              desc: '보통 삿포로역 또는 오도리역 TV타워 앞 집결 (오도리 출발 상품이면 숙소에서 도보 5~7분 컷).',
+              mapQuery: 'Sapporo TV Tower'
+            },
+            {
+              id: 'd2-2',
+              time: '10:30 ~ 17:00',
+              category: '관광',
+              title: '비에이·후라노 핵심 투어',
+              desc: '<strong>패치워크 로드</strong> → <strong>비에이역 점심</strong>(준페이 에비동 등) → <strong>크리스마스 나무</strong> → <strong>흰수염 폭포·청의 호수</strong> → 해 질 녘 <strong>닝구르테라스</strong> 라이트업 감상.',
+              mapQuery: 'Ningle Terrace Furano'
+            },
+            {
+              id: 'd2-3',
+              time: '19:00 ~ 19:30',
+              category: '숙소',
+              title: '삿포로 시내 복귀 & 휴식',
+              desc: '투어 하차 후 호텔에서 잠깐 방한복 정리 및 짧은 휴식.',
+              mapQuery: 'Richmond Hotel Sapporo Odori'
+            },
+            {
+              id: 'd2-4',
+              time: '20:00 ~ 22:00',
+              category: '식사',
+              title: '저녁 식사 (체력 보충)',
+              desc: '투어로 지친 날엔 멀리 가지 말고 숙소 인근 <strong>호르몬풍토</strong>(야키니쿠) 또는 <strong>이치겐 본점</strong>(진한 새우 미소라멘, 웨이팅 감안) 추천.',
+              mapQuery: 'Ebisoba Ichigen Main Shop Sapporo'
+            }
+          ]
+        },
+        {
+          dayNum: 3,
+          label: 'Day 3',
+          date: '1/9 (토)',
+          theme: '삿포로 오전 산책 & 오후 오타루 야경',
+          callout: '✨ 1월 오타루 운하 하이라이트는 <strong>오후 4시 30분경 가스등 점등 매직아워</strong>! 늦어도 <strong>12:30~13:00 전</strong>에 삿포로역에서 JR을 타고 출발해야 밝은 사카이마치도리와 운하 야경을 모두 여유롭게 즐길 수 있어요.',
+          items: [
+            {
+              id: 'd3-1',
+              time: '09:00 ~ 11:30',
+              category: '관광·식사',
+              title: '삿포로 시내 오전 투어',
+              desc: '<strong>니조시장</strong>(호텔 도보 7분)에서 카이센동 아침/브런치 → <strong>삿포로 시계탑 · 홋카이도청 구본청사</strong> 산책.',
+              mapQuery: 'Nijo Market Sapporo'
+            },
+            {
+              id: 'd3-2',
+              time: '12:00 ~ 12:40',
+              category: '이동',
+              title: 'JR 이동 (삿포로 → 미나미오타루)',
+              desc: '삿포로역에서 JR 쾌속 에어포트 탑승(약 35분). <strong>미나미오타루역</strong>에서 내려 오타루역 방향으로 걸으면 내리막·일직선 동선 완성!',
+              mapQuery: 'Minami-Otaru Station'
+            },
+            {
+              id: 'd3-3',
+              time: '12:45 ~ 16:00',
+              category: '관광·디저트',
+              title: '사카이마치도리 & 디저트 투어',
+              desc: '<strong>오타루 오르골당</strong> → <strong>르타오 본점</strong>(2층 카페 치즈케이크·홍차) → <strong>키타카로</strong>(슈크림) · <strong>롯카테이</strong> → <strong>가마에이</strong>(어묵).',
+              mapQuery: 'Otaru Music Box Museum'
+            },
+            {
+              id: 'd3-4',
+              time: '16:15 ~ 17:15',
+              category: '관광·야경',
+              title: '오타루 운하 일몰 & 야경',
+              desc: '가스등 점등 직전~직후 푸른 하늘빛일 때 사진이 가장 예쁩니다.',
+              mapQuery: 'Otaru Canal'
+            },
+            {
+              id: 'd3-5',
+              time: '17:30 ~ 19:00',
+              category: '식사',
+              title: '오타루 저녁 식사',
+              desc: '<strong>마사즈시 본점</strong>(스시) 또는 <strong>와카도리지다이 나루토 본점</strong>(닭 반마리 튀김 + 맥주).',
+              mapQuery: 'Otaru Masazushi Main Branch'
+            },
+            {
+              id: 'd3-6',
+              time: '19:30 ~ 20:10',
+              category: '이동·여유',
+              title: '삿포로 복귀 & 2차',
+              desc: '오타루역에서 JR 탑승 → 스스키노 이자카야 또는 호텔 1층 라운지(웰컴 드링크 활용)로 마무리.',
+              mapQuery: 'Otaru Station'
+            }
+          ]
+        },
+        {
+          dayNum: 4,
+          label: 'Day 4',
+          date: '1/10 (일)',
+          theme: '삿포로 설경, 맥주 박물관 & 모이와야마 야경',
+          items: [
+            {
+              id: 'd4-1',
+              time: '09:30 ~ 11:30',
+              category: '관광',
+              title: '겨울 산책 (택 1)',
+              desc: '① <strong>홋카이도 신궁 &amp; 마루야마 공원</strong>(눈 덮인 숲길 + 롯카테이 신궁점 한정 간식) 또는 ② <strong>시로이 코이비토 파크</strong>(동화 같은 건물·포토존).',
+              mapQuery: 'Hokkaido Jingu Sapporo'
+            },
+            {
+              id: 'd4-2',
+              time: '12:00 ~ 13:30',
+              category: '식사',
+              title: '점심 식사',
+              desc: '삿포로역 <strong>네무로 하나마루</strong>(스텔라 플레이스 6층, 오픈런/번호표 필수 회전초밥) 또는 <strong>스프카레 가라쿠</strong>.',
+              mapQuery: 'Nemuro Hanamaru JR Tower Stellar Place'
+            },
+            {
+              id: 'd4-3',
+              time: '14:00 ~ 16:00',
+              category: '관광',
+              title: '삿포로 맥주 박물관',
+              desc: '붉은 벽돌 건물 관람 후 <strong>맥주 3종 시음 세트</strong>(800엔, 삿포로 클래식·카이타쿠시 등) 즐기기.',
+              mapQuery: 'Sapporo Beer Museum'
+            },
+            {
+              id: 'd4-4',
+              time: '16:30 ~ 18:30',
+              category: '야경',
+              title: '모이와야마 전망대 야경',
+              desc: '로프웨이+모리스카 탑승. 눈 덮인 삿포로 도심 야경 압권 (바람이 매서워 핫팩·장갑 필수, 기상 악화 시 <strong>JR타워 T38 전망대</strong>로 대체).',
+              mapQuery: 'Mt. Moiwa Ropeway Sapporo'
+            },
+            {
+              id: 'd4-5',
+              time: '19:30 ~ 21:30',
+              category: '식사',
+              title: '마지막 날 저녁 만찬',
+              desc: '<strong>효우세츠노몬 / 카니혼케</strong>(털게·대게 코스, 예약 권장) 또는 <strong>스키야키 젠 / 요조라노 징기스칸</strong>(스스키노 관람차 뷰).',
+              mapQuery: 'Hyosetsu no Mon Sapporo'
+            },
+            {
+              id: 'd4-6',
+              time: '21:30 ~',
+              category: '쇼핑',
+              title: '최종 쇼핑 & 짐 싸기',
+              desc: '숙소 바로 앞 <strong>메가돈키호테</strong>에서 면세 쇼핑 마무리 및 캐리어 패킹.',
+              mapQuery: 'MEGA Don Quijote Sapporo Tanukikoji'
+            }
+          ]
+        },
+        {
+          dayNum: 5,
+          label: 'Day 5',
+          date: '1/11 (월)',
+          theme: '여유로운 체크아웃 & 신치토세 공항 털기',
+          items: [
+            {
+              id: 'd5-1',
+              time: '09:30 ~ 10:00',
+              category: '이동',
+              title: '체크아웃 & 공항 이동',
+              desc: '<strong>JR 쾌속 에어포트</strong> 탑승 → 10:40~10:50경 신치토세 공항 도착.',
+              mapQuery: 'Sapporo Station'
+            },
+            {
+              id: 'd5-2',
+              time: '10:50 ~ 12:00',
+              category: '식사·쇼핑',
+              title: '공항 국내선 맛집·기념품',
+              desc: '국제선 수속 전 <strong>국내선 2~3층</strong> 필수 방문! <strong>키노토야</strong>(치즈타르트·극상 우유 아이스크림), <strong>로이스 초콜릿</strong>, <strong>르타오</strong>, <strong>홋카이도 라멘도장</strong>(에비소바 이치겐 등) 해결.',
+              mapQuery: 'New Chitose Airport Domestic Terminal'
+            },
+            {
+              id: 'd5-3',
+              time: '12:00 ~ 13:55',
+              category: '항공',
+              title: '출국 수속 & 탑승',
+              desc: '1월 성수기 국제선 보안검색 대기가 길어 늦어도 <strong>12:00 전후 수속</strong> 권장.',
+              mapQuery: 'New Chitose Airport International Terminal'
+            },
+            {
+              id: 'd5-4',
+              time: '13:55 ~ 17:10',
+              category: '항공',
+              title: '신치토세 출발 → 인천공항 도착',
+              desc: '안전하게 귀국! 즐거운 추억과 함께 마무리합니다.',
+              mapQuery: null
+            }
+          ]
+        }
+      ];
+
+      const FOOD_CATEGORIES = ['전체', '스프카레', '징기스칸', '라멘', '스시·해산물', '게 요리'];
+
+      const FOOD_LIST = [
+        {
+          category: '스프카레',
+          emoji: '🍛',
+          name: '스아게 플러스 / 가라쿠 / 오쿠시바 쇼텐',
+          area: '스스키노 · 오도리 · 삿포로역',
+          reservation: false,
+          tip: '브레이크 타임을 피하거나 오전 11시 오픈런 추천. 닭다리 + 야채 조합이 실패 없는 정석 메뉴입니다.',
+          spots: [
+            { label: '스아게 플러스', query: 'Suage+ Sapporo' },
+            { label: '가라쿠', query: 'Soup Curry GARAKU Sapporo' },
+            { label: '오쿠시바 쇼텐', query: 'Okushiba Shoten Sapporo' }
+          ]
+        },
+        {
+          category: '징기스칸',
+          emoji: '🥩',
+          name: '다루마 5.5점 / 이타다키마스 / 요조라노 본점',
+          area: '스스키노',
+          reservation: true,
+          tip: '다루마 5.5점은 배연 시설·락커가 좋아 냄새 부담이 적습니다. 요조라노 본점은 사전 예약이 가능해 웨이팅 절약에 좋아요.',
+          spots: [
+            { label: '다루마 5.5점', query: 'Daruma 5.5 Sapporo' },
+            { label: '이타다키마스', query: 'Itadakimasu Jingisukan Sapporo' },
+            { label: '요조라노 본점', query: 'Yozora no Jingisukan Sapporo' }
+          ]
+        },
+        {
+          category: '라멘',
+          emoji: '🍜',
+          name: '에비소바 이치겐 / 삿포로 준렌',
+          area: '스스키노 인근 · 공항점 / 히라기시',
+          reservation: false,
+          tip: '이치겐은 진한 새우 국물(신치토세 공항 국내선 라멘도장에도 입점), 준렌은 삿포로 정통 미소라멘 맛집입니다.',
+          spots: [
+            { label: '에비소바 이치겐 본점', query: 'Ebisoba Ichigen Main Shop Sapporo' },
+            { label: '삿포로 준렌', query: 'Sapporo Junren' }
+          ]
+        },
+        {
+          category: '스시·해산물',
+          emoji: '🍣',
+          name: '네무로 하나마루 / 니조시장 오이소 / 마사즈시',
+          area: '삿포로역 · 니조시장 · 오타루',
+          reservation: true,
+          tip: '하나마루는 대기 번호표를 먼저 뽑아두고 백화점 쇼핑을 하면 시간을 크게 절약할 수 있습니다. 마사즈시는 예약 권장.',
+          spots: [
+            { label: '네무로 하나마루', query: 'Nemuro Hanamaru JR Tower Stellar Place' },
+            { label: '니조시장 오이소', query: 'Ohiso Nijo Market Sapporo' },
+            { label: '오타루 마사즈시', query: 'Otaru Masazushi Main Branch' }
+          ]
+        },
+        {
+          category: '게 요리',
+          emoji: '🦀',
+          name: '효우세츠노몬 / 삿포로 카니혼케',
+          area: '스스키노 · 삿포로역',
+          reservation: true,
+          tip: '털게·킹크랩 코스는 1월 성수기 저녁 시간대 워크인이 거의 불가능하므로 사전 예약을 강력 추천합니다.',
+          spots: [
+            { label: '효우세츠노몬', query: 'Hyosetsu no Mon Sapporo' },
+            { label: '삿포로 카니혼케', query: 'Sapporo Kani Honke' }
+          ]
+        }
+      ];
+
+      const PREP_CHECKLIST = [
+        { id: 'prep-1', text: '여권 원본 (텍스리펀·면세 쇼핑용 상시 휴대)' },
+        { id: 'prep-2', text: '비짓재팬웹(Visit Japan Web) 사전 등록 및 QR 캡처' },
+        { id: 'prep-3', text: '비에이·후라노 버스투어 바우처 & 집결지 확인' },
+        { id: 'prep-4', text: '징기스칸 / 게 요리 / 오타루 스시 사전 예약' },
+        { id: 'prep-5', text: '미끄럼 방지 방한화 & 착탈식 아이젠' },
+        { id: 'prep-6', text: '핫팩·방한 장갑·목도리·귀도리 (모이와야마·비에이 필수)' },
+        { id: 'prep-7', text: '엔화 현금 & 해외결제 카드 / eSIM 또는 로밍' },
+        { id: 'prep-8', text: '보조배터리 (추운 날씨 배터리 급방전 대비)' }
+      ];
+
+      /* ---------------------------------------------------------
+         2. STATE & STORAGE HELPERS
+      --------------------------------------------------------- */
+      const STORAGE_TIMELINE_KEY = 'sapporo_2027_timeline_done';
+      const STORAGE_PREP_KEY = 'sapporo_2027_prep_done';
+
+      let activeTab = 'schedule';
+      let selectedDay = 'all'; // 'all' or 1..5
+      let selectedFoodCat = '전체';
+
+      function loadSet(key) {
+        try {
+          const raw = localStorage.getItem(key);
+          return new Set(raw ? JSON.parse(raw) : []);
+        } catch (e) {
+          return new Set();
+        }
+      }
+
+      function saveSet(key, set) {
+        try {
+          localStorage.setItem(key, JSON.stringify(Array.from(set)));
+        } catch (e) {
+          // Ignore storage quota / private mode errors
+        }
+      }
+
+      const timelineDone = loadSet(STORAGE_TIMELINE_KEY);
+      const prepDone = loadSet(STORAGE_PREP_KEY);
+
+      /* ---------------------------------------------------------
+         3. HERO SNOWFALL & D-DAY
+      --------------------------------------------------------- */
+      function initSnowfall() {
+        const container = document.getElementById('snow-container');
+        if (!container) return;
+        const flakeCount = 22;
+        for (let i = 0; i < flakeCount; i++) {
+          const flake = document.createElement('span');
+          flake.className = 'snowflake';
+          const size = (Math.random() * 3.5 + 2).toFixed(1);
+          flake.style.width = size + 'px';
+          flake.style.height = size + 'px';
+          flake.style.left = (Math.random() * 100).toFixed(1) + '%';
+          flake.style.animationDuration = (Math.random() * 6 + 6).toFixed(1) + 's';
+          flake.style.animationDelay = (Math.random() * -10).toFixed(1) + 's';
+          flake.style.opacity = (Math.random() * 0.45 + 0.25).toFixed(2);
+          container.appendChild(flake);
+        }
+      }
+
+      function updateDDay() {
+        const badge = document.getElementById('dday-badge');
+        if (!badge) return;
+        const tripStart = new Date(2027, 0, 7); // 2027-01-07
+        const tripEnd = new Date(2027, 0, 11);  // 2027-01-11
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        const diffDays = Math.round((tripStart - today) / (1000 * 60 * 60 * 24));
+
+        if (diffDays > 0) {
+          badge.textContent = `D-${diffDays}`;
+        } else if (diffDays === 0) {
+          badge.textContent = 'D-DAY ✈️';
+        } else if (today <= tripEnd) {
+          const dayIndex = Math.abs(diffDays) + 1;
+          badge.textContent = `여행 ${dayIndex}일차 ❄️`;
+        } else {
+          badge.textContent = '추억 보관중 ✨';
+        }
+      }
+
+      /* ---------------------------------------------------------
+         4. TOAST & SHARE / COPY / PRINT
+      --------------------------------------------------------- */
+      let toastTimer = null;
+      function showToast(message, icon = '✅') {
+        const toast = document.getElementById('toast');
+        const msgEl = document.getElementById('toast-message');
+        const iconEl = document.getElementById('toast-icon');
+        if (!toast || !msgEl) return;
+
+        msgEl.textContent = message;
+        iconEl.textContent = icon;
+        toast.classList.remove('opacity-0', 'translate-y-2');
+        toast.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.remove('opacity-100', 'translate-y-0');
+          toast.classList.add('opacity-0', 'translate-y-2');
+        }, 2400);
+      }
+
+      function buildShareText() {
+        const lines = [
+          '❄️ [삿포로 4박 5일 겨울 여행 일정]',
+          '📅 2027.01.07(목) ~ 01.11(월)',
+          '✈️ 가는 편: 1/7 09:40 인천 → 12:20 삿포로',
+          '✈️ 오는 편: 1/11 13:55 삿포로 → 17:10 인천',
+          '🏨 숙소: 리치몬드 호텔 삿포로 오도리',
+          '',
+          '▶ Day 1 (1/7 목): 05:00 출발 · 05:30 최민기 픽업 · 공항 · 체크인 · 스프카레 · 백화점 쇼핑 · 스스키노 징기스칸',
+          '▶ Day 2 (1/8 금): 비에이·후라노 설경 버스투어 · 닝구르테라스 · 호르몬풍토/이치겐',
+          '▶ Day 3 (1/9 토): 니조시장 · 시내 산책 · 오후 오타루(사카이마치도리·운하 야경·마사즈시)',
+          '▶ Day 4 (1/10 일): 홋카이도 신궁/시로이코이비토 · 하나마루 · 맥주박물관 · 모이와야마 야경 · 게 요리',
+          '▶ Day 5 (1/11 월): 체크아웃 · 신치토세 공항 국내선 맛집/기념품 · 13:55 출발 → 17:10 인천 도착'
+        ];
+        return lines.join('\n');
+      }
+
+      function copyTextToClipboard(text) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.top = '-9999px';
+          document.body.appendChild(textarea);
+          textarea.select();
+          const ok = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          return ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      /* ---------------------------------------------------------
+         5. RENDER TAB 1: SCHEDULE
+      --------------------------------------------------------- */
+      function renderDayPills() {
+        const container = document.getElementById('day-pills-container');
+        if (!container) return;
+
+        const pills = [
+          { key: 'all', text: '전체 보기' },
+          ...ITINERARY_DAYS.map(d => ({ key: String(d.dayNum), text: `${d.label} · ${d.date.split(' ')[0]}` }))
+        ];
+
+        container.innerHTML = pills.map(p => {
+          const active = String(selectedDay) === p.key;
+          const cls = active
+            ? 'bg-frost text-white border-frost shadow-sm'
+            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50';
+          return `
+            <button
+              type="button"
+              data-day="${p.key}"
+              class="day-pill-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-full border text-xs sm:text-sm font-bold transition ${cls}"
+            >
+              ${p.text}
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.day-pill-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedDay = btn.dataset.day === 'all' ? 'all' : Number(btn.dataset.day);
+            renderDayPills();
+            renderTimeline();
+          });
+        });
+      }
+
+      function updateTimelineProgress() {
+        const total = ITINERARY_DAYS.reduce((acc, d) => acc + d.items.length, 0);
+        const doneCount = timelineDone.size;
+        const el = document.getElementById('timeline-progress-text');
+        if (el) {
+          el.textContent = `${doneCount} / ${total} 완료`;
+        }
+      }
+
+      function renderTimeline() {
+        const container = document.getElementById('timeline-container');
+        if (!container) return;
+
+        const daysToRender = selectedDay === 'all'
+          ? ITINERARY_DAYS
+          : ITINERARY_DAYS.filter(d => d.dayNum === selectedDay);
+
+        container.innerHTML = daysToRender.map(day => {
+          const calloutHtml = day.callout
+            ? `<div class="mx-4 sm:mx-5 mt-4 rounded-xl bg-amberSoft/80 border border-amber-200/90 px-3.5 py-3 text-xs sm:text-sm text-amber-950 leading-relaxed">${day.callout}</div>`
+            : '';
+
+          const itemsHtml = day.items.map((item, idx) => {
+            const isDone = timelineDone.has(item.id);
+            const catClass = CATEGORY_STYLES[item.category] || 'bg-slate-100 text-slate-700 border-slate-200';
+            const isLast = idx === day.items.length - 1;
+            const mapBtnHtml = item.mapQuery
+              ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.mapQuery)}" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1 mt-2.5 px-2.5 py-1.5 rounded-lg bg-slate-50 border border-slate-200 text-xs font-semibold text-frost hover:bg-frostLight transition">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                  지도 보기
+                </a>`
+              : '';
+
+            return `
+              <div class="relative flex gap-3.5 ${isLast ? '' : 'pb-6'} ${isDone ? 'item-done' : ''}" data-item-id="${item.id}">
+                <!-- Vertical Line & Node -->
+                <div class="flex flex-col items-center shrink-0">
+                  <button
+                    type="button"
+                    aria-label="${item.title} 완료 체크"
+                    data-check-id="${item.id}"
+                    class="timeline-check-btn no-print w-7 h-7 rounded-full border-2 flex items-center justify-center transition ${
+                      isDone
+                        ? 'bg-frost border-frost text-white'
+                        : 'bg-white border-slate-300 text-transparent hover:border-frost'
+                    }"
+                  >
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </button>
+                  ${isLast ? '' : '<div class="w-0.5 flex-1 bg-slate-200 mt-1.5"></div>'}
+                </div>
+
+                <!-- Content Card -->
+                <div class="flex-1 min-w-0 -mt-0.5">
+                  <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                    <span class="inline-flex items-center rounded-md bg-navy/5 px-2 py-0.5 text-xs font-bold text-navy tabular-nums">
+                      ${item.time}
+                    </span>
+                    <span class="inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-bold ${catClass}">
+                      ${item.category}
+                    </span>
+                  </div>
+                  <h4 class="item-title text-[15px] sm:text-base font-bold text-navy leading-snug">
+                    ${item.title}
+                  </h4>
+                  <p class="item-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    ${item.desc}
+                  </p>
+                  ${mapBtnHtml}
+                </div>
+              </div>
+            `;
+          }).join('');
+
+          return `
+            <article class="bg-white rounded-2xl border border-slate-200/90 shadow-sm overflow-hidden print-break-avoid">
+              <!-- Day Header -->
+              <div class="bg-gradient-to-r from-navy to-[#1B3A63] text-white px-4 py-3.5 sm:px-5 sm:py-4 flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="inline-flex items-center rounded-md bg-white/15 px-2 py-0.5 text-xs font-extrabold tracking-wide text-sky-200">
+                      ${day.label}
+                    </span>
+                    <span class="text-xs sm:text-sm font-semibold text-slate-200">${day.date}</span>
+                  </div>
+                  <h3 class="mt-1 text-base sm:text-lg font-extrabold tracking-tight text-white">
+                    ${day.theme}
+                  </h3>
+                </div>
+              </div>
+
+              ${calloutHtml}
+
+              <!-- Timeline Items -->
+              <div class="p-4 sm:p-5">
+                ${itemsHtml}
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Bind check events
+        container.querySelectorAll('.timeline-check-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.checkId;
+            if (timelineDone.has(id)) {
+              timelineDone.delete(id);
+            } else {
+              timelineDone.add(id);
+            }
+            saveSet(STORAGE_TIMELINE_KEY, timelineDone);
+            renderTimeline();
+            updateTimelineProgress();
+          });
+        });
+
+        updateTimelineProgress();
+      }
+
+      /* ---------------------------------------------------------
+         6. RENDER TAB 2: FOOD LIST
+      --------------------------------------------------------- */
+      function renderFoodPills() {
+        const container = document.getElementById('food-pills-container');
+        if (!container) return;
+
+        container.innerHTML = FOOD_CATEGORIES.map(cat => {
+          const active = selectedFoodCat === cat;
+          const cls = active
+            ? 'bg-frost text-white border-frost shadow-sm'
+            : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50';
+          return `
+            <button
+              type="button"
+              data-food-cat="${cat}"
+              class="food-pill-btn shrink-0 min-h-[40px] px-3.5 py-2 rounded-full border text-xs sm:text-sm font-bold transition ${cls}"
+            >
+              ${cat}
+            </button>
+          `;
+        }).join('');
+
+        container.querySelectorAll('.food-pill-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectedFoodCat = btn.dataset.foodCat;
+            renderFoodPills();
+            renderFoodList();
+          });
+        });
+      }
+
+      function renderFoodList() {
+        const container = document.getElementById('food-list-container');
+        if (!container) return;
+
+        const filtered = selectedFoodCat === '전체'
+          ? FOOD_LIST
+          : FOOD_LIST.filter(f => f.category === selectedFoodCat);
+
+        container.innerHTML = filtered.map(item => {
+          const reserveBadge = item.reservation
+            ? `<span class="inline-flex items-center rounded-md bg-rose-50 border border-rose-200 px-2 py-0.5 text-[11px] font-bold text-rose-700">예약 권장</span>`
+            : '';
+
+          const mapLinks = item.spots.map(spot => `
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(spot.query)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1 min-h-[36px] px-3 py-1.5 rounded-xl bg-frostLight text-frost text-xs font-bold hover:bg-blue-100 transition"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              ${spot.label}
+            </a>
+          `).join('');
+
+          return `
+            <article class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-sm print-break-avoid">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="inline-flex items-center gap-1 rounded-md bg-amberSoft px-2.5 py-0.5 text-xs font-extrabold text-amberWarm">
+                    ${item.emoji} ${item.category}
+                  </span>
+                  <span class="inline-flex items-center rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-600">
+                    📍 ${item.area}
+                  </span>
+                </div>
+                ${reserveBadge}
+              </div>
+
+              <h3 class="text-base sm:text-lg font-extrabold text-navy">
+                ${item.name}
+              </h3>
+
+              <p class="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                ${item.tip}
+              </p>
+
+              <div class="mt-3.5 flex flex-wrap gap-2 no-print">
+                ${mapLinks}
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      /* ---------------------------------------------------------
+         7. RENDER TAB 3: PREP CHECKLIST
+      --------------------------------------------------------- */
+      function renderPrepChecklist() {
+        const container = document.getElementById('prep-checklist-container');
+        const badge = document.getElementById('prep-progress-badge');
+        const bar = document.getElementById('prep-progress-bar');
+        if (!container) return;
+
+        container.innerHTML = PREP_CHECKLIST.map(item => {
+          const checked = prepDone.has(item.id);
+          return `
+            <button
+              type="button"
+              data-prep-id="${item.id}"
+              class="prep-item-btn w-full min-h-[48px] text-left flex items-center gap-3 px-3.5 py-3 rounded-xl border transition ${
+                checked
+                  ? 'bg-frostLight/60 border-blue-200'
+                  : 'bg-slate-50/70 border-slate-200/80 hover:bg-slate-50'
+              }"
+            >
+              <span class="w-5 h-5 rounded-md border-2 flex items-center justify-center shrink-0 transition ${
+                checked ? 'bg-frost border-frost text-white' : 'bg-white border-slate-300 text-transparent'
+              }">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </span>
+              <span class="text-sm font-medium leading-snug ${checked ? 'line-through text-slate-400' : 'text-navy'}">
+                ${item.text}
+              </span>
+            </button>
+          `;
+        }).join('');
+
+        const total = PREP_CHECKLIST.length;
+        const count = prepDone.size;
+        const pct = Math.round((count / total) * 100);
+        if (badge) badge.textContent = `${count} / ${total}`;
+        if (bar) bar.style.width = `${pct}%`;
+
+        container.querySelectorAll('.prep-item-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.prepId;
+            if (prepDone.has(id)) {
+              prepDone.delete(id);
+            } else {
+              prepDone.add(id);
+            }
+            saveSet(STORAGE_PREP_KEY, prepDone);
+            renderPrepChecklist();
+          });
+        });
+      }
+
+      /* ---------------------------------------------------------
+         8. TAB SWITCHING & HEADER ACTIONS
+      --------------------------------------------------------- */
+      function switchTab(tabName) {
+        activeTab = tabName;
+        const panels = {
+          schedule: document.getElementById('panel-schedule'),
+          food: document.getElementById('panel-food'),
+          tips: document.getElementById('panel-tips')
+        };
+
+        Object.entries(panels).forEach(([key, el]) => {
+          if (!el) return;
+          if (key === tabName) {
+            el.classList.remove('hidden');
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+
+        document.querySelectorAll('.main-tab-btn').forEach(btn => {
+          const isCurrent = btn.dataset.tab === tabName;
+          if (isCurrent) {
+            btn.className = 'main-tab-btn min-h-[44px] rounded-xl text-sm font-bold transition flex items-center justify-center gap-1.5 bg-navy text-white shadow-sm';
+          } else {
+            btn.className = 'main-tab-btn min-h-[44px] rounded-xl text-sm font-bold transition flex items-center justify-center gap-1.5 bg-white text-slate-600 border border-slate-200 hover:bg-slate-50';
+          }
+        });
+      }
+
+      function initEvents() {
+        document.querySelectorAll('.main-tab-btn').forEach(btn => {
+          btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        const btnShare = document.getElementById('btn-share-copy');
+        if (btnShare) {
+          btnShare.addEventListener('click', () => {
+            const ok = copyTextToClipboard(buildShareText());
+            if (ok) {
+              showToast('여행 일정 요약이 복사되었습니다!', '📋');
+            } else {
+              showToast('복사에 실패했습니다. 다시 시도해 주세요.', '⚠️');
+            }
+          });
+        }
+
+        const btnPrint = document.getElementById('btn-print-all');
+        if (btnPrint) {
+          btnPrint.addEventListener('click', () => {
+            selectedDay = 'all';
+            switchTab('schedule');
+            renderDayPills();
+            renderTimeline();
+            setTimeout(() => window.print(), 150);
+          });
+        }
+      }
+
+      /* ---------------------------------------------------------
+         9. INITIALIZE APP
+      --------------------------------------------------------- */
+      window.addEventListener('DOMContentLoaded', () => {
+        initSnowfall();
+        updateDDay();
+        renderDayPills();
+        renderTimeline();
+        renderFoodPills();
+        renderFoodList();
+        renderPrepChecklist();
+        initEvents();
+      });
+    })();
+  </script>
+</body>
+</html>
